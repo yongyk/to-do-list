@@ -1,0 +1,37 @@
+/vendor/
+/node_modules/
+
+# Laravel specific
+/public/storage
+/storage/*.key
+.env
+.env.* 
+
+# Logs
+storage/logs/*.log
+storage/logs/*.log.*
+
+# IDE / Editor
+/.idea/
+/.vscode/
+/*.sublime-project
+/*.sublime-workspace
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Composer / npm debug files
+composer.lock
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Cache / build
+bootstrap/cache/*.php
+public/hot
+public/build
+public/mix-manifest.json
+
+# PHPUnit
+.phpunit.result.cache
